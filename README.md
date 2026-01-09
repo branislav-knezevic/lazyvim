@@ -1,0 +1,2 @@
+# lazyvim
+Configuration for lazyvim
